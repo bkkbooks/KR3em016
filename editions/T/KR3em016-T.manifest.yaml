@@ -1,0 +1,22 @@
+canonical_identifier: bkk:krp/KR3em016/T/v1
+canonical_location: https://kanripo.org/bkk/KR3em016/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 新刊明目良方
+  identifiers:
+    krp: KR3em016
+  tags:
+    kr-categories: KR3em
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3em016.xml
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 1, filename: KR3em016_001-T.yaml, hash: 'sha256:6dc9db88f6ef90356c970683374a843568acec1103c01f3931e45c053b040dff'}
+table_of_contents: []
+hash: sha256:4370d2288b215c684fbe84e3f2d6b33e6e6b4f3470d53be8eac8a3677075c903
