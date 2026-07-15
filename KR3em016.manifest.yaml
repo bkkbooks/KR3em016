@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3em016/v1
 canonical_location: https://kanripo.org/bkk/KR3em016/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 新刊明目良方
   identifiers:
@@ -21,4 +21,4 @@ assets:
     filename: KR3em016_001.yaml
     hash: sha256:6dc9db88f6ef90356c970683374a843568acec1103c01f3931e45c053b040dff
 table_of_contents: []
-hash: sha256:a60983f0113b20bb021a025477805fec2f134e913792fc769a67c18978f214bd
+hash: sha256:7467ee94e439825c93e9c2ce0a147861009a8a98db35530b8e79349250a9d725
